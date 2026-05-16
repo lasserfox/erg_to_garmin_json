@@ -1,0 +1,56 @@
+{
+  "type": "ExecutableStepDTO",
+  "stepId": null,
+  "stepOrder": 0,
+  "stepType": {
+    "stepTypeId": 2,
+    "stepTypeKey": "cooldown",
+    "displayOrder": 2
+  },
+  "childStepId": null,
+  "description": null,
+  "endCondition": {
+    "conditionTypeId": 1,
+    "conditionTypeKey": "lap.button",
+    "displayOrder": 1,
+    "displayable": true
+  },
+  "endConditionValue": null,
+  "preferredEndConditionUnit": null,
+  "endConditionCompare": null,
+  "targetType": {
+    "workoutTargetTypeId": 1,
+    "workoutTargetTypeKey": "no.target",
+    "displayOrder": 1
+  },
+  "targetValueOne": null,
+  "targetValueTwo": null,
+  "targetValueUnit": null,
+  "zoneNumber": null,
+  "secondaryTargetType": {
+    "workoutTargetTypeId": 1,
+    "workoutTargetTypeKey": "no.target",
+    "displayOrder": 1
+  },
+  "secondaryTargetValueOne": null,
+  "secondaryTargetValueTwo": null,
+  "secondaryTargetValueUnit": null,
+  "secondaryZoneNumber": null,
+  "endConditionZone": null,
+  "strokeType": {
+    "strokeTypeId": null,
+    "strokeTypeKey": null,
+    "displayOrder": null
+  },
+  "equipmentType": {
+    "equipmentTypeId": null,
+    "equipmentTypeKey": null,
+    "displayOrder": null
+  },
+  "category": null,
+  "exerciseName": null,
+  "workoutProvider": null,
+  "providerExerciseSourceId": null,
+  "weightValue": null,
+  "weightUnit": null
+}
